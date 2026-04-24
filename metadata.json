@@ -1,0 +1,8 @@
+{
+  "name": "SkyInsight Weather",
+  "description": "Modern weather application featuring real-time conditions, 5-day forecasts, geolocation, and dark mode.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
